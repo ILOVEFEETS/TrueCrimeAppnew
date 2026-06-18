@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="True Crime Archive icon">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ff5d73"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#101115"/>
+  <rect x="48" y="48" width="416" height="416" rx="76" fill="url(#g)"/>
+  <path d="M170 140h172c18 0 32 14 32 32v168c0 18-14 32-32 32H170c-18 0-32-14-32-32V172c0-18 14-32 32-32zm20 40v128h132V180H190zm20 22h92v22h-92zm0 46h92v22h-92z" fill="#fff" opacity="0.94"/>
+</svg>
